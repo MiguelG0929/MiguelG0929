@@ -81,27 +81,6 @@ Passionate about building scalable Java applications with Spring Framework. Skil
 
 ## 📂 Proyectos Destacados / Featured Projects
 
-### **🟢 Proyectos Java/Spring**
-| Proyecto | Descripción | Tecnologías |
-|----------|-------------|-------------|
-| **[Sistema de Gestión](https://github.com/MiguelG0929/sistema-gestion)** | Sistema completo de gestión con Spring Boot | Spring Boot, Spring Security, MySQL, Thymeleaf |
-| **[API REST](https://github.com/MiguelG0929/api-rest)** | API RESTful para gestión de recursos | Spring Boot, JPA, Hibernate, PostgreSQL |
-| **[Microservicios](https://github.com/MiguelG0929/microservices)** | Arquitectura de microservicios básica | Spring Cloud, Docker, Eureka |
-
-### **📱 Proyectos Android**
-| Proyecto | Descripción | Tecnologías |
-|----------|-------------|-------------|
-| **[App de Tareas](https://github.com/MiguelG0929/todo-android)** | Aplicación de lista de tareas | Kotlin, Room, MVVM |
-| **[Clima App](https://github.com/MiguelG0929/weather-app)** | Aplicación del clima | Kotlin, Retrofit, Coroutines |
-
-### **🌐 Proyectos Web**
-| Proyecto | Descripción | Tecnologías |
-|----------|-------------|-------------|
-| **[Portfolio Web](https://github.com/MiguelG0929/portfolio-web)** | Portfolio personal responsivo | HTML, CSS, JavaScript |
-| **[Dashboard](https://github.com/MiguelG0929/admin-dashboard)** | Panel de administración | React, Node.js, MongoDB |
-
----
-
 ## 📈 Actividad Reciente / Recent Activity
 
 <!--START_SECTION:activity-->
@@ -114,28 +93,10 @@ Passionate about building scalable Java applications with Spring Framework. Skil
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tu-email@ejemplo.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/tu-perfil)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/tu-usuario)
-[![Portfolio](https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=google-chrome&logoColor=white)](https://tu-portfolio.com)
-
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lopezirahetamiguelgerardo@gmail.com.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lopezmiguel29/)
 </div>
 
----
-
-## 🔭 Actualmente / Currently
-
-- 🔭 **Trabajando en / Working on:** Proyectos Java con Spring Framework y aplicaciones Android
-- 🌱 **Aprendiendo / Learning:** Spring Cloud, Docker y arquitecturas de microservicios
-- 👯 **Buscando colaborar en / Looking to collaborate on:** Proyectos open source en Java/Spring
-- 🤔 **Buscando ayuda con / Looking for help with:** Mejores prácticas en desarrollo de software
-- 💬 **Pregúntame sobre / Ask me about:** Java, Spring Boot, Android development
-- 📫 **Cómo contactarme / How to reach me:** [Email](mailto:tu-email@ejemplo.com) o [LinkedIn](https://linkedin.com/in/tu-perfil)
-- ⚡ **Dato curioso / Fun fact:** Me encanta aprender nuevas tecnologías y contribuir a proyectos innovadores
-
----
-
-<div align="center">
 
 ### 🎯 **"El código es poesía en movimiento"**
 
