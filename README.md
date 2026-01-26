@@ -19,13 +19,13 @@
 
 <div align="center">
 
-🚀 **Desarrollador Java Junior | Apasionado de Spring Framework | Desarrollo Móvil y Web**
+🚀 **Desarrollador Java | Apasionado de Spring Framework | Desarrollo Móvil y Web**
   
 Apasionado por crear aplicaciones Java escalables con Spring Framework. Con conocimientos en HTML, CSS, JavaScript, Python, bases de datos y desarrollo Android. Siempre motivado para aprender y aportar en proyectos innovadores.
 
 ---
 
-🚀 **Junior Java Developer | Spring Framework Enthusiast | Mobile & Web Developer**
+🚀 **Java Developer | Spring Framework Enthusiast | Mobile & Web Developer**
 
 Passionate about building scalable Java applications with Spring Framework. Skilled in HTML, CSS, JavaScript, Python, databases, and Android development. Always eager to learn and contribute to innovative projects.
 
